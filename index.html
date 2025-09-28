@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IT News Hub | Official</title>
+    <!-- Добавлен современный шрифт для более профессионального вида -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="logo">IT News <span class="accent">HUB</span></div>
+        <nav class="nav-links">
+            <!-- Ссылки теперь ведут на соответствующие ID для рабочей навигации -->
+            <a href="#home">Home</a>
+            <a href="#articles">Latest</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#about">About</a>
+        </nav>
+    </header>
+
+    <main class="page-container">
+
+        <section class="main-content-grid" id="articles">
+
+            <div class="projects-area">
+                <h2>Latest Tech Articles</h2>
+                <div class="card-container">
+
+                    <!-- Card 1: AI Revolution -->
+                    <div class="card">
+                        <img src="https://static.wixstatic.com/media/37a699_65a72d67915f47848cb0c01d2667eb65~mv2.webp/v1/fill/w_568,h_378,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/37a699_65a72d67915f47848cb0c01d2667eb65~mv2.webp" alt="AI Revolution">
+                        <div class="card-content">
+                            <h3>The AI Revolution</h3>
+                            <p>Exploring the latest advancements and ethical implications of artificial intelligence in 2025.</p>
+                            <button class="read-more-btn" onclick="window.location.href='https://www.sciencedirect.com/science/article/abs/pii/S0016328717300046'">Read More</button>
+                        </div>
+                    </div>
+
+                    <!-- Card 2: Cybersecurity -->
+                    <div class="card">
+                        <img src="https://cdn.shopify.com/s/files/1/0299/9215/7283/files/Cybersecurity_certiprof.webp?v=1733832542" alt="Cybersecurity">
+                        <div class="card-content">
+                            <h3>CyberSecurity</h3>
+                            <p>Cybersecurity is the practice of protecting digital systems and data from malicious attacks. It involves a set of tools and practices designed to ensure the confidentiality, integrity, and availability of information.</p>
+                            <button class="read-more-btn" onclick="window.location.href='https://ieeexplore.ieee.org/abstract/document/1201257'">Read More</button>
+                        </div>
+                    </div>
+
+                    <!-- Card 3: Collaborative Robots (Исправлена структура) -->
+                    <div class="card">
+                        <img src="https://img.oemmagazine.org/files/base/pmmi/all/image/2020/12/ABB_YuMi_VI_A.5fd14b99b9220.png?auto=format%2Ccompress&fit=max&q=70&w=1200" alt="Collaborative Robots">
+                        <div class="card-content">
+                            <h3>Collaborative Robots</h3>
+                            <p>This is one of the fastest-growing segments in robotics. Cobots are designed to work safely alongside humans without the need for safety barriers, which makes them ideal for manufacturing and healthcare.</p>
+                            <button class="read-more-btn" onclick="window.location.href='https://ieeexplore.ieee.org/abstract/document/9080724'">Read More</button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <aside class="sidebar-area" id="about">
+                <h3>About This Blog</h3>
+                <p>Welcome to the IT News Hub! We cover the latest trends, breakthroughs, and news in the world of technology, providing deep dives and analysis for tech enthusiasts and professionals.</p>
+                <button class="subscribe-btn">Subscribe to Newsletter</button>
+                <hr class="sidebar-divider">
+                <h4>Contact Info</h4>
+                <p>Email: contact@itnewshub.com</p>
+                <p>Phone: +1 234 567 890</p>
+            </aside>
+
+        </section>
+
+        <!-- Галерея теперь расположена в отдельной секции, чтобы Grid мог управлять ею как отдельной строкой -->
+        <section class="gallery-section" id="gallery">
+            <h2>Image Gallery</h2>
+            <div class="image-gallery">
+                <div class="gallery-item">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQA2h_eMkWDk62853N970iLjhgA8npiEKb_bA&s" onerror="this.onerror=null;this.src='https://placehold.co/400x400/3498db/ffffff?text=Tech+1';" alt="Tech Gadgets">
+                    <div class="caption">Tech Gadgets</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTN3T-7N5WZAfSBZ9fy5hXxSUKHs3NnMR4nMQ&s" onerror="this.onerror=null;this.src='https://placehold.co/400x400/2ecc71/ffffff?text=Data+Center';" alt="Data Center">
+                    <div class="caption">Data Center</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvQ_A1YpPDcscDaiVTYKnCVn2foc3piDKWXg&s" onerror="this.onerror=null;this.src='https://placehold.co/400x400/9b59b6/ffffff?text=Web+Dev';" alt="Web Development">
+                    <div class="caption">Web Development</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjfrrjS_P0NWgeLTB6fWKjUWvnKu8JGHsfyg&s" onerror="this.onerror=null;this.src='https://placehold.co/400x400/e67e22/ffffff?text=Mobile+App';" alt="Mobile App">
+                    <div class="caption">Mobile App</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBJ8RS3TywHb9AoeGXUKAYCHb-kqHy0Uc26A&s" onerror="this.onerror=null;this.src='https://placehold.co/400x400/f1c40f/ffffff?text=Security';" alt="Network Security">
+                    <div class="caption">Network Security</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://cdn.prod.website-files.com/643d2eea03135260bdaca209/6585cea39ae01230757b9f31_QuantumCloud.webp" onerror="this.onerror=null;this.src='https://placehold.co/400x400/c0392b/ffffff?text=Cloud+Comp';" alt="Cloud Computing">
+                    <div class="caption">Cloud Computing</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://i0.wp.com/4experience.co/wp-content/uploads/2022/07/cover-vr-games-augmented-reality-players-are-ready-high-quality-photo-1.jpg?fit=1500%2C1000&amp;ssl=1" onerror="this.onerror=null;this.src='https://placehold.co/400x400/7f8c8d/ffffff?text=VR+Gaming';" alt="VR Gaming">
+                    <div class="caption">VR Gaming</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://datafloq.com/wp-content/uploads/2023/08/robotics-and-automation.jpg" onerror="this.onerror=null;this.src='https://placehold.co/400x400/34495e/ffffff?text=Robotics';" alt="Robotics">
+                    <div class="caption">Robotics</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://blogs.iadb.org/caribbean-dev-trends/wp-content/uploads/sites/34/2017/12/Blockchain1.jpg" onerror="this.onerror=null;this.src='https://placehold.co/400x400/1abc9c/ffffff?text=Blockchain';" alt="Blockchain">
+                    <div class="caption">Blockchain</div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="main-footer">
+        &copy; 2025 IT News Hub. All Rights Reserved.
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,346 @@
+/* -------------------------------------------
+ * GLOBAL AND BASE STYLES
+ * ------------------------------------------- */
+body {
+    font-family: 'Inter', Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    color: #333;
+    /* Установка темного фона для футуристичного стиля */
+    background-color: #1e1e2f;
+    color: #ecf0f1; /* Светлый текст на темном фоне */
+    scroll-behavior: smooth;
+
+    /* Добавление фона кибер-сетки */
+    background-image:
+        radial-gradient(circle at center, rgba(52, 152, 219, 0.1) 1px, transparent 0),
+        radial-gradient(circle at center, rgba(52, 152, 219, 0.1) 1px, transparent 0);
+    background-size: 50px 50px;
+    background-position: 0 0, 25px 25px; /* Смещение для создания сетки */
+}
+
+/* Стили для всего контента внутри страницы должны быть светлыми на темном фоне */
+h2 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #3498db; /* Светло-синий акцент */
+    margin-bottom: 1.5rem;
+    border-bottom: 2px solid #2c3e50;
+    padding-bottom: 0.5rem;
+}
+
+h3 {
+    font-weight: 600;
+    color: #ecf0f1;
+}
+
+/* Изменяем цвет фона для контейнера страницы, чтобы выделить контент */
+.page-container {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 1.5rem;
+    /* Добавляем мягкий, темный фон для основной части, чтобы сетка просвечивала по краям */
+    background-color: rgba(30, 30, 47, 0.95);
+    border-radius: 15px;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.5);
+    padding: 3rem 1.5rem; /* Увеличенный внутренний отступ */
+}
+
+
+/* -------------------------------------------
+ * HEADER AND NAVIGATION (FLEXBOX)
+ * ------------------------------------------- */
+.main-header {
+    background: #1e1e2f; /* Темно-синий, сливается с фоном body */
+    color: #ecf0f1;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5); /* Более выраженная тень */
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: 700;
+}
+
+.logo .accent {
+    color: #3498db;
+}
+
+.nav-links {
+    display: flex;
+    gap: 2rem;
+}
+
+.nav-links a {
+    color: #ecf0f1;
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 500;
+    padding: 0.5rem 0;
+    transition: color 0.3s, border-bottom 0.3s;
+    border-bottom: 2px solid transparent;
+}
+
+.nav-links a:hover,
+.nav-links a:focus {
+    color: #3498db;
+    border-bottom: 2px solid #3498db;
+}
+
+/* -------------------------------------------
+ * MAIN PAGE LAYOUT (CSS GRID)
+ * ------------------------------------------- */
+.main-content-grid {
+    display: grid;
+    grid-template-areas: "projects sidebar";
+    grid-template-columns: 3fr 1fr;
+    gap: 3rem;
+    margin-bottom: 3rem;
+}
+
+.projects-area {
+    grid-area: projects;
+}
+
+/* -------------------------------------------
+ * SIDEBAR (INFO/ABOUT) - СТИЛЬ GLASSMORPHISM
+ * ------------------------------------------- */
+.sidebar-area {
+    grid-area: sidebar;
+    /* Полупрозрачный фон */
+    background: rgba(255, 255, 255, 0.05); /* Меньшая прозрачность для темного фона */
+    color: #ecf0f1;
+    padding: 2rem;
+    border-radius: 20px;
+
+    /* Эффект размытия - основа Glassmorphism */
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+
+    /* Тонкая рамка и тень для эффекта глубины */
+    border: 1px solid rgba(52, 152, 219, 0.3); /* Синяя светящаяся рамка */
+    box-shadow: 0 0 20px rgba(52, 152, 219, 0.4); /* Неоновое свечение */
+}
+
+.sidebar-area h3,
+.sidebar-area h4 {
+    color: #3498db; /* Акцентные заголовки */
+    font-weight: 700;
+}
+
+.sidebar-area p {
+    color: #bdc3c7; /* Светло-серый текст */
+}
+
+.sidebar-divider {
+    border: 0;
+    border-top: 1px dashed #3498db;
+    margin: 1.5rem 0;
+    opacity: 0.8;
+}
+
+.subscribe-btn {
+    width: 100%;
+    /* Красивый градиент для кнопки */
+    background: linear-gradient(45deg, #3498db 0%, #2980b9 100%);
+    color: #fff;
+    padding: 0.8rem 1.5rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 700;
+    transition: all 0.3s, transform 0.2s;
+    margin-top: 1rem;
+    /* Уникальный эффект тени и легкого подъема */
+    box-shadow: 0 4px 10px rgba(52, 152, 219, 0.4);
+}
+
+.subscribe-btn:hover {
+    background: linear-gradient(45deg, #2980b9 0%, #2471a3 100%);
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(52, 152, 219, 0.6);
+}
+
+
+/* -------------------------------------------
+ * ARTICLE CARDS (FLEXBOX)
+ * ------------------------------------------- */
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    margin-top: 1rem;
+}
+
+.card {
+    flex: 1 1 300px;
+    display: flex;
+    flex-direction: column;
+    background: #2c3e50; /* Темный фон карточек */
+    color: #ecf0f1;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid #34495e;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(52, 152, 219, 0.3); /* Легкое синее свечение при наведении */
+}
+
+.card img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.card-content p {
+    flex-grow: 1;
+    margin-bottom: 1rem;
+    color: #bdc3c7; /* Светло-серый текст */
+}
+
+.card-content h3 {
+    color: #ecf0f1;
+}
+
+.read-more-btn {
+    background-color: #3498db;
+    color: #fff;
+    padding: 0.75rem 1.5rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    align-self: flex-start;
+    font-weight: 600;
+    transition: background-color 0.3s;
+}
+
+.read-more-btn:hover {
+    background-color: #2980b9;
+}
+
+/* -------------------------------------------
+ * IMAGE GALLERY (CSS GRID)
+ * ------------------------------------------- */
+.gallery-section {
+    grid-area: gallery;
+}
+
+.image-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.gallery-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid #34495e;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    aspect-ratio: 1 / 1;
+}
+
+.gallery-item:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 15px rgba(52, 152, 219, 0.4);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: opacity 0.3s;
+}
+
+.gallery-item:hover img {
+    opacity: 0.8;
+}
+
+.caption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(52, 152, 219, 0.8); /* Фон подписи - акцентный синий */
+    color: #fff;
+    text-align: center;
+    padding: 0.75rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+    transform: translateY(100%);
+    transition: transform 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.gallery-item:hover .caption {
+    transform: translateY(0);
+}
+
+/* -------------------------------------------
+ * FOOTER
+ * ------------------------------------------- */
+.main-footer {
+    background: #1e1e2f; /* Сливается с фоном Body */
+    color: #bdc3c7;
+    text-align: center;
+    padding: 1.5rem 0;
+    font-size: 0.9rem;
+    margin-top: 3rem;
+}
+
+/* -------------------------------------------
+ * RESPONSIVENESS (Адаптивность для мобильных устройств)
+ * ------------------------------------------- */
+@media (max-width: 900px) {
+    .main-content-grid {
+        grid-template-areas:
+            "projects"
+            "sidebar";
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .main-header {
+        flex-direction: column;
+        padding: 1rem;
+    }
+
+    .nav-links {
+        margin-top: 0.75rem;
+        gap: 1rem;
+    }
+
+    .card-container {
+        gap: 1.5rem;
+    }
+
+    .image-gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .page-container {
+        padding: 2rem 1rem; /* Уменьшаем отступы на мобильных устройствах */
+    }
+}
